@@ -42,7 +42,7 @@ pdf-extract.workspace = true
 
 # Candle dependencies - not used on Linux ARM
 [target.'cfg(not(all(target_os = "linux", target_arch = "aarch64")))'.dependencies]
-candle-core = { version = "0.9.1", features = [] }
+candle-core = { version = "0.9.2", features = [] }
 candle-nn = "0.9.1"
 candle-transformers = "0.9.1"
 tokenizers = "0.21.1"
